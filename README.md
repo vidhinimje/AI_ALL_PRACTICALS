@@ -53,10 +53,6 @@ Machine Learning basics
 
 👨‍💻 Author
 
-Aman Pandey
+Vidhi Nimje
 B.Tech – Computer Science Engineering
 
-GitHub:
-https://github.com/Amancs23049
-
-⭐ If you find this repository helpful, consider giving it a star.
